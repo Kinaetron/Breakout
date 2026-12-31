@@ -1,5 +1,11 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
+	<ItemGroup>
+		<Content Include="Content\**\*">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
+
   <Import Project=".\CopyMoonlibs.targets" />
 	
   <PropertyGroup>
@@ -10,8 +16,12 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\..\Spelunk\Spelunk\Spelunk.csproj" />
     <ProjectReference Include="..\MoonTools.ECS\MoonTools.ECS.csproj" />
-    <ProjectReference Include="..\MoonWorks\MoonWorks.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Content\Textures\" />
   </ItemGroup>
 
 </Project>

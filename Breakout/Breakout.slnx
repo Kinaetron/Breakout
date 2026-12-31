@@ -1,5 +1,5 @@
 <Solution>
+  <Project Path="../../Spelunk/Spelunk/Spelunk.csproj" />
   <Project Path="../MoonTools.ECS/MoonTools.ECS.csproj" />
-  <Project Path="../MoonWorks/MoonWorks.csproj" />
   <Project Path="Breakout.csproj" />
 </Solution>
