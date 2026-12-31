@@ -8,8 +8,8 @@ internal class Program
     {
         var windowCreateInfo = new WindowCreateInfo(
              "Breakout",
-             1280,
-             720,
+             Dimensions.GAME_WIDTH,
+             Dimensions.GAME_HEIGHT,
              ScreenMode.Windowed
          );
 
